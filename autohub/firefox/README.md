@@ -4,8 +4,8 @@ By Zicspanico. Edizione per telefoni **ARM a 64 bit**. Serve per vedere in Strea
 
 | App | Versione | APK (circa 213 MB) | Feed |
 |---|---|---|---|
-| AutoHub Connect Parking | 2.2.2 (222) · Radio e TV | [AutoHub-Connect-Parking-2.2.2.apk](https://github.com/zicspanico-cmd/zikar-midi-privacy/releases/download/autohub-radio-tv-2.2.2/AutoHub-Connect-Parking-2.2.2.apk) | [latest.json](latest.json) |
-| AutoHub Connect | 2.2.2 (282) · Radio e TV | [AutoHub-Connect-2.2.2.apk](https://github.com/zicspanico-cmd/zikar-midi-privacy/releases/download/autohub-radio-tv-2.2.2/AutoHub-Connect-2.2.2.apk) | [connect.json](connect.json) |
+| AutoHub Connect Parking | 2.2.3 (223) · Radio e TV | [AutoHub-Connect-Parking-2.2.3.apk](https://github.com/zicspanico-cmd/zikar-midi-privacy/releases/download/autohub-radio-tv-2.2.3/AutoHub-Connect-Parking-2.2.3.apk) | [latest.json](latest.json) |
+| AutoHub Connect | 2.2.3 (283) · Radio e TV | [AutoHub-Connect-2.2.3.apk](https://github.com/zicspanico-cmd/zikar-midi-privacy/releases/download/autohub-radio-tv-2.2.3/AutoHub-Connect-2.2.3.apk) | [connect.json](connect.json) |
 
 - **Come si ottiene**: AutoHub Connect Parking (dalla 1.0.64) propone da sola la propria edizione con Firefox ai telefoni che hanno i requisiti. **AutoHub Connect con Firefox si installa dall'installatore di Connect dentro Parking** (pulsante «Installa AutoHub Connect con Firefox»), anche restando sulla Parking normale: Connect va sempre installata da Parking, mai aprendo direttamente l'APK, altrimenti Android Auto non la elenca.
 - Stesso certificato originale e stessi identificativi: si installa sopra le app esistenti, attivazione e dati restano.
