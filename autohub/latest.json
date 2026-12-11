@@ -1,9 +1,9 @@
 {
   "packageName": "it.autohub.ec3.hostprobe",
-  "versionCode": 212,
-  "versionName": "2.1.2",
+  "versionCode": 213,
+  "versionName": "2.1.3",
   "minSdk": 30,
-  "apkUrl": "https://raw.githubusercontent.com/zicspanico-cmd/zikar-midi-privacy/main/autohub/AutoHub-EC3-2.1.2.apk",
-  "sha256": "783a8e19fbdd95b0b15fb7b61f55fd9c7ded6d95c942859bcca93bc9e41bf19a",
-  "sizeBytes": 10495142
+  "apkUrl": "https://raw.githubusercontent.com/zicspanico-cmd/zikar-midi-privacy/main/autohub/AutoHub-EC3-2.1.3.apk",
+  "sha256": "c2c0bbcb66b4f48a752535694afa6a97a4f452edc0685c75d47497d0188aa24c",
+  "sizeBytes": 10671950
 }
