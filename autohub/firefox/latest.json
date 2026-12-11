@@ -1,9 +1,9 @@
 {
   "packageName": "it.autohub.ec3.hostprobe",
-  "versionCode": 223,
-  "versionName": "2.2.3",
+  "versionCode": 224,
+  "versionName": "2.2.4",
   "minSdk": 30,
-  "apkUrl": "https://github.com/zicspanico-cmd/zikar-midi-privacy/releases/download/autohub-radio-tv-2.2.3/AutoHub-Connect-Parking-2.2.3.apk",
-  "sha256": "965fdf368a886621b1bae6b3bab70be8b4d74b38380c83ac87775a2258947b74",
-  "sizeBytes": 213454757
+  "apkUrl": "https://github.com/zicspanico-cmd/zikar-midi-privacy/releases/download/autohub-radio-tv-2.2.4/AutoHub-Connect-Parking-2.2.4.apk",
+  "sha256": "a30acbfb9878ddb98b7f548e1420cbd33894a48c6e18dbd4816c4c097f4cbdac",
+  "sizeBytes": 214965881
 }

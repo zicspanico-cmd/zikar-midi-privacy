@@ -1,9 +1,9 @@
 {
   "packageName": "it.autohub.connect",
-  "versionCode": 283,
-  "versionName": "2.2.3",
+  "versionCode": 284,
+  "versionName": "2.2.4",
   "minSdk": 30,
-  "apkUrl": "https://github.com/zicspanico-cmd/zikar-midi-privacy/releases/download/autohub-radio-tv-2.2.3/AutoHub-Connect-2.2.3.apk",
-  "sha256": "3c911b10fd643d177d8b8abca83fe089142cd3f1f6facfba66ac6d2b321b2281",
-  "sizeBytes": 213084425
+  "apkUrl": "https://github.com/zicspanico-cmd/zikar-midi-privacy/releases/download/autohub-radio-tv-2.2.4/AutoHub-Connect-2.2.4.apk",
+  "sha256": "7964b14b39c92c4ccb168295b1872f21ff1c6a9391a2882870907a32f21301c6",
+  "sizeBytes": 214593785
 }
