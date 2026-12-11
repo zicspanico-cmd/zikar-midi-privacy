@@ -1,9 +1,9 @@
 {
   "packageName": "it.autohub.connect",
-  "versionCode": 260,
-  "versionName": "2.1.5",
+  "versionCode": 261,
+  "versionName": "2.1.6",
   "minSdk": 30,
-  "apkUrl": "https://raw.githubusercontent.com/zicspanico-cmd/zikar-midi-privacy/main/autohub/connect/2.1.5/AutoHub-Connect-2.1.5.apk",
-  "sha256": "53cc2b9d889dee2997d16f4d1e84e78db35f86b79f46c4f411f917bd16a6fa17",
-  "sizeBytes": 16054226
+  "apkUrl": "https://raw.githubusercontent.com/zicspanico-cmd/zikar-midi-privacy/main/autohub/connect/2.1.6/AutoHub-Connect-2.1.6.apk",
+  "sha256": "dcaf606395b1be438e12df360931dcd0f1ad8c143dd5e5cbf8586b230f4af25f",
+  "sizeBytes": 17563850
 }
